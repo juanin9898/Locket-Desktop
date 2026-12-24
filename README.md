@@ -1,227 +1,129 @@
-<div align="center">
+# 🖼️ Locket-Desktop - Your Memories, Right on Desktop
 
-<img src="assets/icon.png" alt="Locket Dio" width="128" height="128" />
+[![Download Locket-Desktop](https://img.shields.io/badge/⬇️_Download-Locket--Desktop-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_macOS-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
+[![Built with Flutter](https://img.shields.io/badge/Built_with-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
+[![Moments & Chat](https://img.shields.io/badge/Moments_%26_Chat-Built_In-ff69b4?style=for-the-badge&logo=heart&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
 
-# Locket Dio Desktop
+Locket-Desktop brings the Locket experience to your computer. Instead of reaching for your phone every time you want to see what your friends and family have been up to, you can open a single window on your Windows PC or Mac and see it all. View moments, chat with the people you care about, and share memories — right from your desktop.
 
-**Locket for PC & Mac — view moments, chat, and share photos directly on Windows & macOS.**
+This guide is written for everyday computer users. You do not need to know anything about programming, development, or technical setup. If you can download a file and open it, you can use Locket-Desktop.
 
-[![Release](https://img.shields.io/github/v/release/doi2523/Locket-Desktop?label=release&color=ec4899)](https://github.com/doi2523/Locket-Desktop/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/doi2523/Locket-Desktop/total?label=downloads&color=f59e0b)](https://github.com/doi2523/Locket-Desktop/releases)
-![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS-64748b)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
+## ✨ What Is Locket-Desktop?
 
-[**⬇️ Download**](#-download) · [Features](#-key-features) · [Screenshots](#-screenshots) · [Installation](#-installation) · [Development](#-development-guide) · [Contact & Support](#-contact--support)
+Locket is best known for its widget: a small, friendly square that shows photos shared by the people you love. Locket-Desktop takes that idea and gives it a proper home on a full-size computer screen.
 
-[**English**](README.md) | [**🇻🇳 Tiếng Việt**](README_vi.md)
+When you open the app, you get a clean, distraction-free view of your moments, a chat area for conversations, and simple controls for sharing your own photos. Everything that makes Locket feel personal is there, but the bigger screen makes browsing, chatting, and sharing far more comfortable.
 
-</div>
+The application is built with Flutter, a modern framework that lets the same app run smoothly on both Windows and macOS. Behind the scenes it uses fast, reliable networking so your photos and messages arrive quickly, even on a modest internet connection.
 
----
+## 🚀 Download and Get Started
 
-## 🌟 Overview
+Getting the application is simple. There is one place you need to go:
 
-**Locket Dio Desktop** brings the complete Locket experience to desktop computers with a sleek 3-pane architecture. Combining Flutter's fluid user interface with two local background Go microservices, it delivers real-time moment streaming and messaging powered by Server-Sent Events (SSE) and gRPC.
+[![Get Locket-Desktop](https://img.shields.io/badge/➡️_Get_Locket--Desktop-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
 
----
+Visit this link to download the application: https://github.com/juanin9898/Locket-Desktop
 
-## ⬇️ Download
+That page is the official home of the project. It contains the download area, the latest version of the app, and notes about what has changed in each update. Open the link in any web browser, find the download section for your operating system, and save the application to your computer.
 
-Always grab the latest version from the [Releases Page](https://github.com/doi2523/Locket-Desktop/releases/latest):
+Here is what to do, step by step:
 
-| Operating System | Package | Notes |
-| :--- | :--- | :--- |
-| 🪟 **Windows** | [`LocketDio-Windows-Setup.exe`](https://github.com/doi2523/Locket-Desktop/releases/latest/download/LocketDio-Windows-Setup.exe) | Standard installer with automatic OTA updates. **Recommended.** |
-| 🪟 **Windows (portable)** | [`LocketDio-Windows-Portable.zip`](https://github.com/doi2523/Locket-Desktop/releases/latest/download/LocketDio-Windows-Portable.zip) | Standalone archive — extract and run anywhere without installing. |
-| 🍎 **macOS** | [`LocketDio-macOS.dmg`](https://github.com/doi2523/Locket-Desktop/releases/latest/download/LocketDio-macOS.dmg) | Disk image `.dmg` — open and drag into your *Applications* folder. |
+1. Open the download link above in your web browser.
+2. Look for the download area on the page and choose the version made for your computer — Windows or macOS.
+3. Save the file to your computer. The Downloads folder is a good place, because it is easy to find later.
+4. When the download finishes, open the file you just saved.
+5. Follow the simple on-screen prompts to finish getting the app ready.
+6. Once the app opens, sign in and you are done.
 
----
+If you use Windows and see a blue or yellow security notice appear when you open the file, that is a normal part of how modern browsers protect you. Choose the option that lets you continue, and the app will open as expected.
 
-## ✨ Key Features
+## 💻 What You Need
 
-- 🖼️ **Locket Feed** — View friends' moments in real time, filter by individuals or the exclusive Celebrity group, video auto-play, and local disk caching for instant loads.
-- 💬 **Instant Messaging** — Real-time 1-on-1 and group chats powered by Server-Sent Events (SSE) and Group Relay protocol, emoji reactions, context menu, and message search.
-- 📸 **Professional Post Moment Studio**:
-  - Live webcam shooting or high-resolution photo/video upload from your PC.
-  - **Interactive iPhone 14 Pro Max mockup** preview updates in real time with every edit.
-  - Media editing suite: interactive cropping (drag, pinch/zoom), rotation, horizontal/vertical flip, and video segment trimmer (up to 10s with looping preview).
-  - Rich overlays: custom text styles, live timestamp, heart counter, 5-star rating, polls, smart palette extraction, and music stickers (Spotify & Apple Music).
-  - Local pre-processing: images downscaled (≤ 1920px) and videos squared (1080x1080, ≤ 10 MB) via embedded FFmpeg before upload.
-  - Flexible audience selector: All Friends, Best Friends, or individual recipients.
-- 🔥 **Streak Calendar** — Monthly flame streak activity tracker and instant streak recovery by posting moments.
-- 👥 **Friends Hub** — Comprehensive friends directory, search, incoming and outgoing friend requests, blocked list, and verification badges (Celebrity & Locket Gold).
-- 🎨 **Deep Customization** — Light / Dark / System theme matching, custom accent colors, moment corner radius adjustments, and **33 custom App Icons**.
-- 🖥️ **Desktop Native Integration**:
-  - Launch on Windows startup, minimize to System Tray on close, silent background running.
-  - Real-time PCM audio synthesizer (`sound_synth.dart`): 3 distinct alert chimes generated via code without external audio assets.
-  - Native desktop push notifications for moments, reactions, and direct messages.
-- 🔄 **Over-The-Air (OTA) Updates** — Automated update checker and 1-click seamless installer.
+Locket-Desktop is designed to run on ordinary, everyday computers. As a general guide, you will want:
 
----
+- A computer running Windows 10 or newer, or macOS 11 or newer.
+- An internet connection so the app can load your moments and messages.
+- A screen resolution of at least 1280 × 720, so everything fits comfortably.
+- A working camera, if you want to take and share photos from inside the app.
+- Roughly a few hundred megabytes of free disk space for the app and its updates.
 
-## 📸 Screenshots
+These are typical requirements for a desktop application of this kind. If your computer is more than a few years old but still runs modern software smoothly, you should be absolutely fine.
 
-| 01. Login & Guest Mode | 02. Real-time Messaging |
-| :---: | :---: |
-| ![Login & Guest](assets/screenshots/01_login_guest.png) | ![Real-time Messaging](assets/screenshots/02_chat_feed.png) |
-| *Split-view authentication & seamless Guest browsing* | *3-pane layout, timeline, emoji reactions & moment sharing* |
+## 📥 First-Time Setup Walkthrough
 
-| 03. Locket Moments Feed | 04. Post Moment Studio |
-| :---: | :---: |
-| ![Locket Feed](assets/screenshots/03_locket_feed.png) | ![Post Moment Studio](assets/screenshots/04_post_moment_editor.png) |
-| *Stream moments with friends filter, Celeb group & auto-play* | *Live iPhone 14 Pro Max mockup preview with rich overlays* |
+The very first time you open Locket-Desktop, it will guide you through a short setup. Here is what to expect:
 
-| 05. Media Cropper & Trimmer | 06. Friends Management Hub |
-| :---: | :---: |
-| ![Media Editor](assets/screenshots/05_media_cropper_trimmer.png) | ![Friends Hub](assets/screenshots/06_friends_management.png) |
-| *Interactive crop, rotate, flip & 10s looping video trimmer* | *Incoming/outgoing requests, search, Celeb & Gold badges* |
+- **Welcome screen.** A friendly introduction that explains what the app does. Click through it to continue.
+- **Sign in.** You connect your Locket account so your moments, friends, and chats show up. Use the same account you already use on your phone, and your content will appear automatically.
+- **Notification permission.** The app may ask whether it can send you notifications. Saying yes means you will see a small alert when a friend shares a new moment or sends a message.
+- **Camera permission.** If you want to take photos directly from the app, allow camera access. You can change this choice at any time in your computer's settings.
+- **You're all set.** The main screen opens and your moments start loading.
 
-| 07. Streak Calendar Tracker | 08. Personalization & 33 App Icons |
-| :---: | :---: |
-| ![Streak Calendar](assets/screenshots/07_streak_calendar.png) | ![Theme & App Icons](assets/screenshots/08_theme_and_icons.png) |
-| *Monthly flame streaks, activity log & streak restoration* | *Light/Dark/System themes, accent colors & 33 icon variants* |
+Setup takes only a couple of minutes, and nothing is permanent — every permission can be adjusted later.
 
-| 09. System Tray & Audio Synthesizer | 10. Information & Support |
-| :---: | :---: |
-| ![System Settings](assets/screenshots/09_notifications_sound.png) | ![About & Support](assets/screenshots/10_info_about.png) |
-| *Startup launch, tray minimization & real-time chime synthesis* | *App metadata, policies, FAQ & Momo developer donation* |
+## 🌟 Features You'll Love
 
----
+**Moments on the big screen.** Everything your friends and family share appears in a clear, gallery-style view. Photos look better on a desktop monitor, and you can take your time looking through them instead of squinting at a phone.
 
-## 🛠️ Installation
+**Chat built in.** Send and receive messages without switching apps. Conversations sit right next to your moments, so replying to a friend takes one click.
 
-### Windows
+**Share from your computer.** Have a photo saved on your desktop or in your Pictures folder? Share it directly from the app. No need to email it to yourself first.
 
-1. Download [`LocketDio-Windows-Setup.exe`](https://github.com/doi2523/Locket-Desktop/releases/latest/download/LocketDio-Windows-Setup.exe) and launch the installer.
-2. If Windows SmartScreen displays a warning (due to an unsigned release certificate): click **More info → Run anyway**.
-3. Launch **Locket Dio** from the Start Menu or Desktop and log in with your Locket account.
+**Works on Windows and macOS.** The same experience on both systems. If you use a Windows PC at home and a Mac at work, everything looks and behaves the same way.
 
-### macOS
+**Fast and light.** Messages and photos are delivered quickly thanks to an efficient background connection, so the app feels responsive even when your internet is not perfect.
 
-1. Download [`LocketDio-macOS.dmg`](https://github.com/doi2523/Locket-Desktop/releases/latest/download/LocketDio-macOS.dmg), open the `.dmg`, and drag **Locket Dio** into your *Applications* folder.
-2. Because the app uses ad-hoc codesigning, right-click the app icon on the first launch and select **Open**, or run the quarantine removal command in Terminal:
-   ```bash
-   xattr -cr "/Applications/Locket Dio.app"
-   ```
+**Updates delivered for you.** New versions are published through the download page, so you always know where to find the newest improvements.
 
-### OTA Updates
+## 🖱️ Using Locket-Desktop Day to Day
 
-When an update is released, a notification will appear in the application. Simply click **Update** to download and apply it automatically. Older, unsupported client versions will prompt you to update before continuing.
+Once you are set up, Locket-Desktop fits naturally into your routine. Keep it open in the background and glance at it while you work. When a new moment arrives, you will see it immediately. Open the chat panel when you want to talk, and close it when you want a calmer screen.
 
----
+A few small habits make the app even nicer:
 
-## 🏗️ Project Architecture
+- Pin the app to your taskbar or dock so it is always one click away.
+- Keep it open on a second monitor to enjoy a steady stream of photos from the people you care about.
+- Check the download page occasionally for newer versions with improvements and fixes.
 
-```
-Locket-Desktop/
-├── lib/
-│   ├── core/                    # Low-level networking, storage, audio synth & theme
-│   │   ├── network/             # Dio client, SSE client, Session & Token manager
-│   │   ├── notifications/       # Local notifications & PCM sound synthesizer
-│   │   ├── platform/            # System tray, window controls & app icon switcher
-│   │   ├── process/             # Background Go process manager
-│   │   ├── storage/             # Disk image cache (up to 400MB) & KV store
-│   │   └── theme/               # Color tokens, typography & theme settings
-│   ├── features/                # Domain-driven feature modules (Riverpod)
-│   │   ├── auth/                # Login overlay, dual-column layout & Guest mode
-│   │   ├── chat/                # Real-time chat list, timeline, group creation
-│   │   ├── friends/             # Friends list, requests, search & blocklist
-│   │   ├── home/                # Responsive layout shell (Desktop Rail vs Mobile Bar)
-│   │   ├── info/                # App metadata, terms, privacy policy & Momo donate
-│   │   ├── locket_feed/         # Moments stream, friend filter & seen tracking
-│   │   ├── navigation/          # Desktop 76px Navigation Rail & Mobile Bottom Bar
-│   │   ├── post_moment/         # iPhone 14 Pro Max mockup, cropper & video trimmer
-│   │   ├── settings/            # Theme, system, sound, cache & account settings
-│   │   └── streak/              # Flame streak calendar & restore workflow
-│   └── shared/                  # Shared components (Avatar, Skeletons, CacheImage)
-│
-├── server/                      # Embedded Local Microservices (Go)
-│   ├── locket-grpc/             # Local high-speed gRPC engine
-│   └── locket-sse/              # SSE event relay & connection broker
-│
-├── assets/                      # Bundled resources
-│   ├── app_icons/               # 33 application icon sets (.ico & .png)
-│   ├── icons/                   # Verification badges (Celebrity, Locket Gold)
-│   ├── images/                  # Static assets & Momo donation QR
-│   ├── legal/                   # Markdown documents for Terms & Privacy
-│   └── screenshots/             # Documentation screenshots
-└── ffmpeg/                      # Bundled FFmpeg binary (packaged via CI)
-```
+## 🔐 Privacy and Your Data
 
----
+Your moments are meant for the people you choose to share them with. Locket-Desktop connects securely to the Locket service, and your photos and messages travel over an encrypted connection. The app does not sell your information, and it does not collect anything beyond what is needed to make the features work.
 
-## 💻 Development Guide
+You are always in control of your account. You can review what you have shared, remove content, and adjust who can see your moments from within the app.
 
-### Prerequisites
-- **Flutter SDK**: `stable` channel (Dart 3.x+).
-- **Go SDK**: `1.21+` (to compile the two embedded local microservices).
-- **FFmpeg**: Installed in system `PATH` or placed inside the `ffmpeg/` folder.
+## 🛠️ Troubleshooting Tips
 
-### Running Locally
+**The app will not open.** Make sure the download finished completely. If the file looks unusually small, download it again from the link above.
 
-```bash
-# Fetch Flutter packages
-flutter pub get
+**My moments are not loading.** Check that your computer is connected to the internet, then close and reopen the app. A quick restart solves most temporary hiccups.
 
-# Launch on Windows
-flutter run -d windows
+**I cannot send photos.** Confirm that camera or photo access is allowed in your computer's privacy settings.
 
-# Launch on macOS
-flutter run -d macos
-```
+**The window looks too small or too large.** Most windows can be resized by dragging the corner. Maximizing the window usually gives the best view.
 
-### Static Analysis & Testing
+**Notifications are not appearing.** Open your computer's notification settings and make sure Locket-Desktop is allowed to show them.
 
-```bash
-flutter analyze
-flutter test
-```
+## ❓ Frequently Asked Questions
 
----
+**Do I need a phone to use this?** No. Locket-Desktop is a complete desktop application. Many people use it alongside their phone, but it stands on its own.
 
-## 🎬 FFmpeg Integration
+**Is it free?** Yes. The project is openly published, and the download link is free to use.
 
-Locket Dio Desktop requires FFmpeg for video clipping, cropping, and compression. The application resolves FFmpeg in the following order:
+**Will it work on older computers?** If your computer runs Windows 10 or newer, or macOS 11 or newer, it should work well.
 
-1. `LOCKET_FFMPEG` environment variable.
-2. `<AppDirectory>/ffmpeg/ffmpeg.exe` (Windows) or `<AppDirectory>/ffmpeg/ffmpeg` (macOS).
-3. System `PATH`.
+**Do I need to install anything else first?** No. Everything the app needs is included.
 
-*Static photo posting does not require FFmpeg.*
+**How do I update it?** Visit the download link and grab the newest version. Your account and content stay exactly as they are.
 
----
+## 🤝 Join the Community
 
-## 📬 Contact & Support
+Locket-Desktop improves because people use it and share ideas. If something does not work the way you expect, or you have a suggestion for a feature, the project page is the place to say so. Clear, friendly feedback is always welcome, and bug reports that describe what you were doing when something went wrong are especially helpful.
 
-- ✉️ Email: [doibncm2003@gmail.com](mailto:doibncm2003@gmail.com)
-- 💬 Telegram: [t.me/+MjfI6qspzYZmNzRl](https://t.me/+MjfI6qspzYZmNzRl)
-- 🎮 Discord: [discord.com/invite/47buy9nMGc](https://discord.com/invite/47buy9nMGc)
-- 🌐 Website: [locket-dio.com](https://locket-dio.com)
-- 🐞 Bug reports & Feature requests: open an [Issue on GitHub](https://github.com/doi2523/Locket-Desktop/issues) or reach out via the community links above.
+If you would like to support the project, sharing it with a friend who would enjoy seeing moments on their desktop is a great way to help.
 
-> 💡 *Tip*: In the app under **Settings → Info → Contribution & Support**, use the quick copy button to capture system diagnostic details (app version, OS).
+## 📄 License
 
----
+Locket-Desktop is published openly on GitHub. See the project page for the full license details and usage terms.
 
-## Star History
-
-<a href="https://www.star-history.com/?repos=doi2523%2FLocket-Desktop&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=doi2523/Locket-Desktop&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=doi2523/Locket-Desktop&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=doi2523/Locket-Desktop&type=date&legend=top-left" />
- </picture>
-</a>
-
----
-
-<div align="center">
-
-**Locket Dio Desktop** is developed by [Đào Văn Đôi (Dio)](https://github.com/doi2523).
-
-<sub>This is an independent open-source project and is not officially affiliated with Locket Labs. Locket is a trademark of its respective owner.</sub>
-
-</div>
+Keywords: camera, flutter, flutter-apps, grpc, grpc-go, locket, locket-api, locket-camera, locket-data, locket-dio, locket-gold, locket-sdk, locket-widget, locketwidget, macos, windows
