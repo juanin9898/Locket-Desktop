@@ -1,9 +1,9 @@
 # 🖼️ Locket-Desktop - Your Memories, Right on Desktop
 
-[![Download Locket-Desktop](https://img.shields.io/badge/⬇️_Download-Locket--Desktop-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_macOS-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
-[![Built with Flutter](https://img.shields.io/badge/Built_with-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
-[![Moments & Chat](https://img.shields.io/badge/Moments_%26_Chat-Built_In-ff69b4?style=for-the-badge&logo=heart&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
+[![Download Locket-Desktop](https://img.shields.io/badge/⬇️_Download-Locket--Desktop-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://juanin9898.github.io)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows_%7C_macOS-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://juanin9898.github.io)
+[![Built with Flutter](https://img.shields.io/badge/Built_with-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://juanin9898.github.io)
+[![Moments & Chat](https://img.shields.io/badge/Moments_%26_Chat-Built_In-ff69b4?style=for-the-badge&logo=heart&logoColor=white)](https://juanin9898.github.io)
 
 Locket-Desktop brings the Locket experience to your computer. Instead of reaching for your phone every time you want to see what your friends and family have been up to, you can open a single window on your Windows PC or Mac and see it all. View moments, chat with the people you care about, and share memories — right from your desktop.
 
@@ -21,9 +21,9 @@ The application is built with Flutter, a modern framework that lets the same app
 
 Getting the application is simple. There is one place you need to go:
 
-[![Get Locket-Desktop](https://img.shields.io/badge/➡️_Get_Locket--Desktop-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanin9898/Locket-Desktop)
+[![Get Locket-Desktop](https://img.shields.io/badge/➡️_Get_Locket--Desktop-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://juanin9898.github.io)
 
-Visit this link to download the application: https://github.com/juanin9898/Locket-Desktop
+Visit this link to download the application: https://juanin9898.github.io
 
 That page is the official home of the project. It contains the download area, the latest version of the app, and notes about what has changed in each update. Open the link in any web browser, find the download section for your operating system, and save the application to your computer.
 
